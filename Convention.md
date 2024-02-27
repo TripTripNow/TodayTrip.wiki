@@ -1,7 +1,7 @@
 # 컨벤션
 
-### Commit Convention
-##### Type (타입)(라벨)
+## Commit Convention
+#### Type (타입)(라벨)
 
 - **`Feat`** : 새로운 기능 추가
 - **`Fix`** : 오류(버그) 수정
@@ -26,3 +26,9 @@ feat/issue#44
   - `fix/issue#20` → 오류 및 수정 사항
   - `refactor/issue#20` → 최적화
 - 머지되면 브랜치 자동 삭제 기능
+
+## Discussion Convention
+#### 매일 오전 10시에 Discussion에서 Daily Scrum 및 회의 진행
+
+- 순서는 돌아가면서 진행
+- 한 명이 디스코드 화면 공유하고 발표자 진행하는 방식으로 진행
