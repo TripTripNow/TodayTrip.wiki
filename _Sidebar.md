@@ -8,7 +8,7 @@
      <li><a href="https://github.com/TripTripNow/TodayTrip/wiki/Commit-Convention">Commit Convention</a></li>
      <li><a href="https://github.com/TripTripNow/TodayTrip/wiki/Discussion-Convention">Discussion Convention</a></li>
      <li><a href="https://github.com/TripTripNow/TodayTrip/wiki/%EA%B0%9C%EB%B0%9C-%EB%B0%A9%EC%8B%9D">개발 방식</a></li>
-     <li><a href="">Git branch 전략</a></li>
+     <li><a href="https://github.com/TripTripNow/TodayTrip/wiki/Git-branch-%EC%A0%84%EB%9E%B5">Git branch 전략</a></li>
      <li><a href="">개 방식</a></li>
      <li><a href="">개 방식</a></li>
      <li><a href="">발 방식</a></li>
