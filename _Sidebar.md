@@ -4,7 +4,7 @@
   <summary>📜Rules </summary>
   <ul>
     <li><a href="https://github.com/TripTripNow/TodayTrip/wiki/Ground-Rules">Ground Rules</a></li>
-     <li><a href="https://github.com/TripTripNow/TodayTrip/wiki/Convention">Convention</a></li>
+     <li><a href="https://github.com/TripTripNow/TodayTrip/wiki/Branch-Convention">Branch Convention</a></li>
      <li><a href="https://github.com/TripTripNow/TodayTrip/wiki/Commit-Convention">Commit Convention</a></li>
      <li><a href="https://github.com/TripTripNow/TodayTrip/wiki/Discussion-Convention">Discussion Convention</a></li>
   </ul>
