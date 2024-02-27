@@ -24,3 +24,12 @@
      <li><a href="https://github.com/TripTripNow/TodayTrip/wiki/2%EC%B0%A8-QA">QA 2차</a></li>
   </ul>
 </details>
+
+<details>
+  <summary> Trouble Shooting </summary>
+  <ul>
+    <li><a href="">A</a></li>
+     <li><a href="">A</a></li>
+     <li><a href="">A</a></li>
+  </ul>
+</details>
