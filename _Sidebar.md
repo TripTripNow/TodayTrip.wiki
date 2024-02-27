@@ -7,6 +7,8 @@
      <li><a href="https://github.com/TripTripNow/TodayTrip/wiki/Branch-Convention">Branch Convention</a></li>
      <li><a href="https://github.com/TripTripNow/TodayTrip/wiki/Commit-Convention">Commit Convention</a></li>
      <li><a href="https://github.com/TripTripNow/TodayTrip/wiki/Discussion-Convention">Discussion Convention</a></li>
+     <li><a href="">개발 방식</a></li>
+     <li><a href="">개발 방식</a></li>
   </ul>
 </details>
 
