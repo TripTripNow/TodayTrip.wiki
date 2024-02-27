@@ -1,4 +1,14 @@
 <h1>TodayTrip</h1>
+
+<details>
+  <summary>📜Rules </summary>
+  <ul>
+    <li><a href="">Q</a></li>
+     <li><a href="">Q</a></li>
+     <li><a href="">Q</a></li>
+  </ul>
+</details>
+
 <details>
   <summary>❓QA </summary>
   <ul>
