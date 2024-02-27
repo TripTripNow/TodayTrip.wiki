@@ -3,8 +3,8 @@
 <details>
   <summary>📜Rules </summary>
   <ul>
-    <li><a href="">Q</a></li>
-     <li><a href="">Q</a></li>
+    <li><a href="">Ground Rules</a></li>
+     <li><a href="">Convention</a></li>
      <li><a href="">Q</a></li>
   </ul>
 </details>
