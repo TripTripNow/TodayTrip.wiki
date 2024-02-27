@@ -38,7 +38,7 @@
   <summary> 기술 선택 방식</summary>
   <ul>
     <li><a href="">Test</a></li>
-     <li><a href="">CSS</a></li>
+     <li><a href="https://github.com/TripTripNow/TodayTrip/wiki/CSS-%EA%B8%B0%EC%88%A0-%EC%84%A0%ED%83%9D">CSS</a></li>
      <li><a href="">Test</a></li>
   </ul>
 </details>
