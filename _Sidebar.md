@@ -11,7 +11,7 @@
      <li><a href="https://github.com/TripTripNow/TodayTrip/wiki/Git-branch-%EC%A0%84%EB%9E%B5">Git branch 전략</a></li>
      <li><a href="https://github.com/TripTripNow/TodayTrip/wiki/Naming">Naming</a></li>
      <li><a href="https://github.com/TripTripNow/TodayTrip/wiki/%ED%8F%B4%EB%8D%94-%EA%B5%AC%EC%A1%B0">폴더 구조</a></li>
-     <li><a href="">발 방식</a></li>
+     <li><a href="https://github.com/TripTripNow/TodayTrip/wiki/import-%EA%B2%BD%EB%A1%9C">import 경로</a></li>
      <li><a href="">발 방식</a></li>
      <li><a href="">발 방식</a></li>
      <li><a href="">발 방식</a></li>
