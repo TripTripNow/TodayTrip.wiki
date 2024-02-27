@@ -39,6 +39,6 @@
   <ul>
     <li><a href="">Test</a></li>
      <li><a href="https://github.com/TripTripNow/TodayTrip/wiki/CSS-%EA%B8%B0%EC%88%A0-%EC%84%A0%ED%83%9D">CSS</a></li>
-     <li><a href="">Story book?</a></li>
+     <li><a href="https://github.com/TripTripNow/TodayTrip/wiki/%EC%8A%A4%ED%86%A0%EB%A6%AC%EB%B6%81-%EA%B8%B0%EC%88%A0-%EC%84%A0%ED%83%9D">Story book?</a></li>
   </ul>
 </details>
