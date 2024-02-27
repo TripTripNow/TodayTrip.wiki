@@ -1,6 +1,3 @@
-# 컨벤션
-
-
 ## Branch Convention
 
 ```bash
