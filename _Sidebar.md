@@ -4,7 +4,7 @@
   <summary>📜Rules </summary>
   <ul>
     <li><a href="https://github.com/TripTripNow/TodayTrip/wiki/Ground-Rules">Ground Rules</a></li>
-     <li><a href="">Convention</a></li>
+     <li><a href="https://github.com/TripTripNow/TodayTrip/wiki/Convention">Convention</a></li>
      <li><a href="">Q</a></li>
   </ul>
 </details>
