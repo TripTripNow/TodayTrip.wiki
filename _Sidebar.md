@@ -28,7 +28,7 @@
 <details>
   <summary> Trouble Shooting </summary>
   <ul>
-    <li><a href="">A</a></li>
+    <li><a href="https://github.com/TripTripNow/TodayTrip/wiki/Delete-%E2%90%8D-eslint-(prettier-prettier)-%ED%95%B4%EA%B2%B0%EB%B0%A9%EB%B2%95">Delete ␍ eslint (prettier/prettier) 해결방법</a></li>
      <li><a href="">A</a></li>
      <li><a href="">A</a></li>
   </ul>
