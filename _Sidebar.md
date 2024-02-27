@@ -13,15 +13,6 @@
      <li><a href="https://github.com/TripTripNow/TodayTrip/wiki/%ED%8F%B4%EB%8D%94-%EA%B5%AC%EC%A1%B0">폴더 구조</a></li>
      <li><a href="https://github.com/TripTripNow/TodayTrip/wiki/import-%EA%B2%BD%EB%A1%9C">import 경로</a></li>
      <li><a href="https://github.com/TripTripNow/TodayTrip/wiki/%ED%95%A8%EC%88%98-%EC%9E%91%EC%84%B1-%EB%B0%A9%EC%8B%9D">함수 작성 방식</a></li>
-     <li><a href="">발 방식</a></li>
-     <li><a href="">발 방식</a></li>
-     <li><a href="">발 방식</a></li>
-     <li><a href="">발 방식</a></li>
-     <li><a href="">발 방식</a></li>
-     <li><a href=""> 방식</a></li>
-     <li><a href="">개</a></li>
-     <li><a href="">개</a></li>
-
   </ul>
 </details>
 
