@@ -34,3 +34,6 @@ Nav
 - 날짜가 지나지 않은 경우 예약 만료됨으로 보여지는 현상 -> 시간만 고려된 것 같음
 - 달력 동그라미 위치 다름
 - 예약 승인을 누른 다음, 승인 거절 탭 진입 시 잠시 no data 보여지는 현상
+
+체험 상세 페이지, 내 체험 관리 페이지 공통 문제
+- The resource <URL> was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate as value and it is preloaded intentionally
